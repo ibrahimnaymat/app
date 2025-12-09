@@ -1,0 +1,11 @@
+{
+        "name": "docker-compose-demo",
+        "version": "1.0.0",
+        "main": "server.js",
+        "dependencies": {
+                "express": "^4.17.1",
+                "mongoose": "^8.19.2",
+                "nginx": "^1.1.0",
+                "redis": "^4.7.1"
+        }
+}
